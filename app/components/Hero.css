@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+ 
+ 
+.hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #acedff;
+    background-size: 100% 100%;
+}
+ 
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0;
+    width: 50%;
+    min-width: 350px;
+    padding-left: 100px;
+ 
+}
+.hero-title{
+    font-size: 3.2rem;
+    font-weight: 300;
+    color: #ffffff;
+}
+.hero-subtitle{
+    color: #ffffff;
+    font-family: 'Cinzel', 'Playfair Display', 'Cormorant Garamond', serif;
+    font-size: 3.75rem;
+}
+ 
+.hero-phrase{
+    color: #acedff;
+    font-size: 1.55rem;
+        margin-top: 1rem;
+    max-width: 500px;
+    font-family: 'Inter', 'Nunito', 'Roboto', 'Open Sans', Arial, sans-serif;
+ 
+}
+ 
+.hero-description{
+    display: block;
+    font-size: 1.25rem;
+    color: #acedff;
+    margin-top: 2rem;
+}
+ 
+.hero-image{
+    width: 30%;
+}

@@ -1,0 +1,35 @@
+.gallery-grido {
+   border-top: 10px solid orangered !important;
+  border-bottom:10px solid orangered !important;
+}
+.gallery-gridg {
+  border-top: 10px solid green !important;
+  border-bottom: 10px solid green !important;
+ 
+}
+.gallery-gridb {
+    border-top:10px solid blue !important;
+  border-bottom:10px solid blue !important;
+   
+}
+.videoo{
+    border-top: 10px solid orangered !important;
+
+}
+.videog{
+    border-top: 10px solid green !important;
+
+}
+.videob{
+    border-top: 10px solid blue !important;
+
+}
+.official-linko{
+background: linear-gradient(90deg, #ff9100 0%, #ff6600 100%);
+}
+.official-linkg{
+background: linear-gradient(90deg, #28a745 0%, #218838 100%);
+}
+.official-linkb{
+background: linear-gradient(90deg, #007bff 0%, #0056b3 100%);
+}

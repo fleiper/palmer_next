@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+
+/* ---------- Configurações Globais ---------- */
+body {
+  display: flex;
+  background-color: #ffffff;
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #475569;
+  -webkit-font-smoothing: antialiased;
+}
+ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none; /* Remove os pontos de lista */
+  font-size: 1.2rem; /* Ajuste do tamanho da fonte */
+  color: #64748b; /* Cor de texto suave */
+  line-height: 1.8;
+}
+
+ul li {
+  padding-bottom: 12px; /* Espaçamento entre os itens */
+}
+
+ul b {
+  color: #334155; /* Cor do texto em negrito */
+  font-weight: 600;
+}
+
+/* ---------- Layout Principal ---------- */
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  background-color: #ffffff;
+}
+.college-logo {
+  display: block;          
+  margin: 0 auto 40px auto;
+  max-width: 300px;      
+  width: 100%;            
+  height: auto;            
+}
+/* ---------- GALERIA DE 2 IMAGENS (Grid) ---------- */
+.gallery-grid,.gallery-gridg,.gallery-grido,.gallery-gridb  {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px; 
+  margin-bottom: 48px;
+  width: 100%;
+  border-top: 10px solid rgb(168, 27, 27);
+  border-bottom: 10px solid rgb(168, 27, 27);
+  padding:10px;
+}
+
+
+.image-card {
+  width: auto;
+  height: auto; /* Altura fixa para alinhar as duas */
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  position: relative;
+}
+
+
+.college-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Corta para preencher sem distorcer */
+  transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+
+/* Efeito Zoom suave ao passar o mouse */
+.image-card:hover .college-image {
+  transform: scale(1.1);
+}
+
+
+/* ---------- Descrição ---------- */
+.description {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #64748b;
+  max-width: 820px;
+  margin: 0 auto 50px auto;
+  text-align: start;
+
+
+}
+
+
+/* ---------- Vídeo ---------- */
+.video, .videob, .videoo, .videog {
+  width: 1150px;;
+  border-top: 10px solid rgb(168, 27, 27);
+  border-radius: 24px;
+  box-shadow: 0 20px 40px -10px rgba(37, 99, 235, 0.15);
+  margin-bottom: 50px;
+  display: block;
+}
+
+
+/* ---------- Título da Seção (Cursos) ---------- */
+.section-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.75rem;
+  color: #1e293b;
+  margin-top: 40px;
+  margin-bottom: 32px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+
+.section-title::before {
+  content: '';
+  display: block;
+  width: 6px;
+  height: 32px;
+  background-color: #3b82f6;
+  border-radius: 4px;
+  margin-right: 16px;
+}
+
+
+/* ---------- Tabela ---------- */
+.table-wrapper {
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+
+.courses-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+
+.courses-table th {
+  background-color: #f8fafc;
+  color: #334155;
+  padding: 24px;
+  text-align: left;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+
+.courses-table td {
+  padding: 24px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #475569;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: all 0.2s ease;
+}
+
+
+.courses-table td:first-child {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+
+.courses-table tr:hover td {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  padding-left: 30px;
+}
+
+
+.courses-table tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* ---------- Botão Oficial (Gradiente) ---------- */
+.official-link,.official-linko,.official-linkg,.official-linkb {
+  display: inline-block;
+  margin: 50px auto 0 auto;
+  padding: 18px 48px;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(90deg, #911e1e 0%, #dc1919 100%);
+  color: white;
+  border-radius: 50px;
+  box-shadow: 0 10px 20px rgba(49, 130, 206, 0.3);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+
+
+.official-link:hover,.official-linko:hover ,.official-linkg:hover ,.official-linkb:hover  {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(49, 130, 206, 0.4);
+  background: linear-gradient(90deg, #4299e1 0%, #3182ce 100%);
+}
+ 
+/* ---------- Animação ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+ 
+/* ---------- Responsividade ---------- */
+@media (max-width: 768px) {
+  .main {
+    padding: 25px;
+    margin: 20px;
+  }
+ 
+  .title {
+    font-size: 1.8rem;
+  }
+ 
+  .courses-table th,
+  .courses-table td {
+    padding: 15px;
+    font-size: 0.9rem;
+  }
+ 
+  .official-link {
+    width: 100%; /* Botão largura total no celular */
+    box-sizing: border-box;
+  }
+}

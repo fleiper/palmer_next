@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500&family=Roboto:wght@400;700&display=swap');
+ 
+/* ---------- Layout Geral ---------- */
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width:100vw;
+ height: 100vh;
+  background-color: #f3f4f6;
+  font-family: 'Roboto', sans-serif;
+  padding: 20px;
+}
+
+
+
+
+/* ---------- O Card Principal ---------- */
+.pagina {
+  display: flex;
+  background-color: white;
+  width: 800px;
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  padding: 30px;
+}
+ 
+/* ---------- Sidebar (Esquerda) ---------- */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 30%;
+  padding-right: 20px;
+}
+ 
+.avatar-wrapper {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background-color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+ 
+.avatar-icon {
+  width: 100%;
+  height: 100%;
+  color: white;
+}
+ 
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  text-align: center;
+}
+ 
+.btn-action, a {
+  background: none;
+  border: none;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-transform: uppercase;
+  color: #000;
+  transition: color 0.2s;
+}
+ 
+.btn-action:hover, a:hover {
+  color: #555;
+  text-decoration: underline;
+}
+ 
+/* ---------- Conteúdo (Direita) ---------- */
+.content {
+  flex: 1;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2.2rem;
+  margin: 0 0 20px 0;
+  color: #000;
+  letter-spacing: 0.5px;
+}
+ 
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 1rem;
+  color: #000;
+  font-weight: 500;
+}
+ 
+.info-item {
+  margin: 0;
+}
+
+/* ---------- Formulário (Modo Edição) ---------- */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.form-group label {
+  font-size: 0.95rem;
+  color: #000;
+  font-weight: 600;
+}
+
+.form-input {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: 'Roboto', sans-serif;
+  color: #333;
+  background-color: #f9f9f9;
+  transition: all 0.2s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #333;
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+}
+ 
+/* ---------- Rodapé e Ícones ---------- */
+.footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+  padding-top: 30px;
+}
+ 
+.footer-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.2rem;
+  color: #000;
+  cursor: pointer;
+}
+ 
+.icon-star {
+  width: 28px;
+  height: 28px;
+  color: #ffeb3b;
+  filter: drop-shadow(0px 1px 1px rgba(0,0,0,0.3));
+}
+ 
+.icon-calendar {
+  width: 24px;
+  height: 24px;
+  color: #e53935;
+}
+ 
+/* ---------- Responsividade (Mobile) ---------- */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    padding: 20px;
+  }
+ 
+  .sidebar {
+    width: 100%;
+    padding-right: 0;
+    margin-bottom: 24px;
+  }
+ 
+  .content {
+    padding-left: 0;
+    text-align: center;
+  }
+ 
+  .footer {
+    justify-content: center;
+  }
+}
+ 

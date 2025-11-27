@@ -1,0 +1,144 @@
+/* Import fonts se ainda não tiver no global */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&am…');
+ 
+.main-header {
+    background-color: #a3ebff; /* Cor original mantida */
+    width: 100%;
+    /* Removemos position: fixed, agora ela empurra o conteúdo para baixo normalmente */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.375); /* Linha sutil para dividir */
+}
+ 
+.nav-container {
+    max-width: 1200px; /* Alinhamento profissional: o conteúdo não estica até o infinito */
+    margin: 0 auto; /* Centraliza o container */
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+/* --- LOGO --- */
+.logo-area {
+    cursor: pointer;
+        max-width: 150px; /* Alinhamento profissional: o conteúdo não estica até o infinito */
+ 
+}
+ 
+.brand-title {
+    font-family: 'Playfair Display', serif; /* Fonte acadêmica elegante */
+    font-size: 2rem;
+    color: white;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+ 
+.logo-area:hover .brand-title {
+    transform: scale(1.02);
+}
+ 
+/* --- NAVEGAÇÃO --- */
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espaço entre os botões */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+ 
+/* Botões de Ícone (Home e Perfil) */
+.icon-btn {
+    background: rgba(29, 3, 93, 0.15); /* Fundo sutil */
+    border: none;
+    border-radius: 12px; /* Cantos arredondados modernos (squircle) */
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+ 
+.icon-btn2 {
+    border: none;
+    border-radius: 12px; /* Cantos arredondados modernos (squircle) */
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+ 
+.icon-btn img {
+    width: 28px;
+    height: auto;
+}
+ 
+.icon-btn2 img {
+    width: 50px;
+    height: auto;
+}
+ 
+.icon-btn:hover {
+    background: rgba(255, 255, 255, 0.4); /* Fica mais claro ao passar o mouse */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+ 
+.icon-btn2:hover {
+    background: rgba(255, 255, 255, 0.4); /* Fica mais claro ao passar o mouse */
+    transform: translateY(-2px);
+}
+ 
+/* Divisória vertical pequena */
+.separator {
+    width: 1px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.4);
+    margin: 0 10px;
+}
+ 
+/* Botão Sair (Texto) */
+.logout-btn {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+ 
+.logout-btn:hover {
+    background: white;
+    color: #acedff; /* Inverte as cores no hover */
+}
+ 
+/* Responsividade */
+@media (max-width: 768px) {
+    .nav-container {
+        padding: 1rem;
+    }
+    .brand-title {
+        font-size: 1.5rem;
+    }
+    .icon-btn {
+        width: 40px;
+        height: 40px;
+    }
+    .icon-btn img {
+        width: 22px;
+    }
+    .logout-btn {
+        padding: 6px 15px;
+        font-size: 0.9rem;
+    }
+}  

@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&family=Poppins:wght@300;400;500;600;700&display=swap');
+ 
+:root {
+    --principal: #6275d6;
+    --branco: #f5faff;
+    --cinza: #d5dadf;
+    --preto: #060613;
+ 
+    --titulo: "Lexend Deca";
+    --texto: "Poppins";
+}
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+.container-registro {
+    background-color: var(--branco);
+    background-image: url('/drone_fundo.gif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vh;
+    padding: 20px;
+}
+ 
+h1 {
+    font-family: var(--titulo);
+    margin-bottom: 40px;
+    color: var(--branco);
+    text-align: center;
+    font-size: 2.3rem;
+}
+ 
+p, a, input, button {
+    font-family: var(--texto);
+}
+ 
+.card-container {
+    background-color: rgba(0, 0, 0, 0.619);
+    padding: 50px;
+    border-radius: 20px;
+    border: 1px solid rgba(96, 63, 187, 0.2);
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 2px 20px 20px rgb(0, 0, 0);
+}
+ 
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+ 
+.form input[type=text],
+.form input[type=email],
+.form input[type=password] {
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: none;
+    color: var(--principal);
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.9);
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+ 
+.form input[type=text]:focus,
+.form input[type=email]:focus,
+.form input[type=password]:focus {
+    box-shadow: 0 0 0 2px var(--principal);
+}
+ 
+.form input[type=submit] {
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: var(--principal);
+    color: var(--branco);
+    opacity: 0.9;
+    transition: 0.3s;
+    cursor: pointer;
+}
+ 
+.form input[type=submit]:hover {
+    opacity: 1;
+    transform: scale(1.02);
+}
+ 
+.form-buttons {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
+    gap: 10px;
+}
+ 
+ 
+.form-buttons button:hover {
+    background-color: var(--principal);
+    color: var(--branco);
+}
+ 
+.register-button-container {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+ 
+p {
+    margin-bottom: 20px;
+    color: var(--branco);
+}
+ 
+.register-button {
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    color: var(--preto);
+    font-size: 18px;
+    font-weight: 600;
+    background-color: var(--branco);
+    transition: 0.3s;
+    cursor: pointer;
+}
+ 
+.register-button:hover {
+    background-color: var(--principal);
+    color: var(--branco);
+}
+ 
+.register-button-link {
+    text-decoration: none;
+}
+ 
+.register-button-container p{
+    padding-top: 30px;
+}
+ 
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+        background-position: center;
+    }
+ 
+    h1 {
+        font-size: 1.8rem;
+    }
+ 
+    .form input[type=submit],
+    .register-button {
+        font-size: 16px;
+    }
+}

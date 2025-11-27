@@ -1,0 +1,106 @@
+/* Footer.module.css */
+
+*{
+    border-box: border-box;
+    margin:0px;
+    padding:0px;
+}
+.footer {
+  background-color: #2c3e50; /* Cinza escuro elegante */
+  color: #ecf0f1;
+  padding: 4rem 0 1.5rem 0;
+  margin-top: 4rem;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.column h3 {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  position: relative;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+ 
+/* O traço azul embaixo do título */
+.column h3::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  background-color: #82d8f6; /* Azul da Palmer */
+  margin-top: 0.5rem;
+  border-radius: 2px;
+}
+ 
+.text {
+  color: #bdc3c7;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+ 
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+ 
+.list li {
+  margin-bottom: 0.8rem;
+}
+ 
+.link {
+  color: #ecf0f1;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+ 
+.link:hover {
+  color: #82d8f6; /* Azul no hover */
+  transform: translateX(5px); /* Efeito sutil de movimento */
+}
+ 
+.icon {
+  color: #82d8f6;
+  font-size: 1.1rem;
+}
+ 
+/* Redes Sociais */
+.socials {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+ 
+.socialLink {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+}
+ 
+.socialLink:hover {
+  background-color: #82d8f6;
+  color: #2c3e50;
+  transform: translateY(-3px);
+}
+ 
+/* Rodapé inferior */
+.bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  color: #95a5a6;
+  font-size: 0.875rem;
+}
